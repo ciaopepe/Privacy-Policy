@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EmuDeS Support</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --panel: #12151d;
+    --panel-border: #232838;
+    --text: #e8ebf3;
+    --text-muted: #9aa3b8;
+    --cyan: #29c7e0;
+    --crimson: #e02e6b;
+    --warn-bg: #2a1620;
+    --warn-border: #5a2338;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+  }
+  a { color: var(--cyan); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+
+  header.hero {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+  .logo-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, var(--cyan), var(--crimson));
+    font-weight: 800;
+    font-size: 22px;
+    letter-spacing: -0.5px;
+    color: #0b0d12;
+    margin-bottom: 16px;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 8px;
+    background: linear-gradient(135deg, var(--cyan), var(--crimson));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .tagline {
+    color: var(--text-muted);
+    font-size: 16px;
+    margin: 0;
+  }
+
+  section {
+    margin-bottom: 40px;
+  }
+  h2 {
+    font-size: 20px;
+    margin: 0 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--panel-border);
+  }
+  h3 {
+    font-size: 16px;
+    margin: 0 0 8px;
+  }
+
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 14px;
+    padding: 20px 24px;
+  }
+
+  .contact-email {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 17px;
+    font-weight: 600;
+  }
+
+  ul { margin: 8px 0 0; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+
+  .warning {
+    margin-top: 20px;
+    padding: 14px 16px;
+    background: var(--warn-bg);
+    border: 1px solid var(--warn-border);
+    border-radius: 10px;
+    font-size: 14px;
+    color: #f0c4d2;
+  }
+
+  details.faq {
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 12px;
+    padding: 4px 20px;
+    margin-bottom: 12px;
+  }
+  details.faq + details.faq { margin-top: 0; }
+  details.faq summary {
+    cursor: pointer;
+    padding: 14px 0;
+    font-weight: 600;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  details.faq summary::-webkit-details-marker { display: none; }
+  details.faq summary::after {
+    content: "+";
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--text-muted);
+    margin-left: 12px;
+  }
+  details.faq[open] summary::after { content: "\2212"; }
+  details.faq p {
+    margin: 0 0 16px;
+    color: var(--text-muted);
+  }
+
+  .privacy-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+  }
+
+  footer {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 13px;
+    padding-top: 24px;
+    border-top: 1px solid var(--panel-border);
+  }
+  footer p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="logo-badge">ED</div>
+    <h1>EmuDeS Support</h1>
+    <p class="tagline">EmuDeS is a Nintendo DS emulator for iPhone and iPad.</p>
+  </header>
+
+  <section id="support">
+    <h2>Support</h2>
+    <div class="card">
+      <p>If you have any questions, encounter a problem, or would like to report a bug, please contact us at:</p>
+      <a class="contact-email" href="mailto:support@example.com">support@example.com</a>
+
+      <h3 style="margin-top:24px;">When reporting a problem, please include:</h3>
+      <ul>
+        <li>iPhone or iPad model</li>
+        <li>iOS/iPadOS version</li>
+        <li>EmuDeS version</li>
+        <li>A description of the problem</li>
+      </ul>
+
+      <div class="warning">
+        Please do not send copyrighted game ROMs or other copyrighted content when contacting support.
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <details class="faq">
+      <summary>What game files can I use with EmuDeS?</summary>
+      <p>EmuDeS does not provide or distribute copyrighted game ROMs. You must obtain and use game files that you have the legal right to use.</p>
+    </details>
+
+    <details class="faq">
+      <summary>Does EmuDeS collect personal information?</summary>
+      <p>No. EmuDeS does not collect, store, or transmit personal information or usage data.</p>
+    </details>
+
+    <details class="faq">
+      <summary>Where are my save files stored?</summary>
+      <p>Save data is stored locally on your device. EmuDeS does not upload your save data to our servers.</p>
+    </details>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <div class="card">
+      <a class="privacy-link" href="privacy-policy.html">Read our Privacy Policy &rarr;</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About EmuDeS</h2>
+    <div class="card">
+      <p>EmuDeS is an independently developed Nintendo DS emulator for iPhone and iPad.</p>
+      <p style="margin-bottom:0; color: var(--text-muted);">EmuDeS is not affiliated with or endorsed by Nintendo.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 EmuDeS. All rights reserved.</p>
+  </footer>
+
+</div>
+</body>
+</html>

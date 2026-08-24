@@ -1,60 +1,229 @@
-# Privacy Policy for EmuDes
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EmuDeS Privacy Policy</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --panel: #12151d;
+    --panel-border: #232838;
+    --text: #e8ebf3;
+    --text-muted: #9aa3b8;
+    --cyan: #29c7e0;
+    --crimson: #e02e6b;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+  }
+  a { color: var(--cyan); text-decoration: none; }
+  a:hover { text-decoration: underline; }
 
-**Last updated: August 24, 2026**
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
 
-EmuDes ("the App") is a Nintendo DS emulator for iPhone and iPad.
+  header.hero {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .logo-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, var(--cyan), var(--crimson));
+    font-weight: 800;
+    font-size: 22px;
+    letter-spacing: -0.5px;
+    color: #0b0d12;
+    margin-bottom: 16px;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 8px;
+    background: linear-gradient(135deg, var(--cyan), var(--crimson));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .updated {
+    display: inline-block;
+    color: var(--text-muted);
+    font-size: 13px;
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 999px;
+    padding: 4px 14px;
+    margin-top: 4px;
+  }
+  .tagline {
+    color: var(--text-muted);
+    font-size: 16px;
+    margin: 16px 0 0;
+  }
 
-We respect your privacy. EmuDes does not collect, store, transmit, or share personal information or usage data.
+  section {
+    margin-bottom: 32px;
+  }
+  h2 {
+    font-size: 19px;
+    margin: 0 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--panel-border);
+  }
 
-## Information We Collect
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 14px;
+    padding: 20px 24px;
+  }
+  .card p { margin: 0 0 12px; }
+  .card p:last-child { margin-bottom: 0; }
 
-EmuDes does **not** collect any personal information, including:
+  ul { margin: 8px 0 0; padding-left: 20px; }
+  li { margin-bottom: 6px; }
 
-* Name, email address, or contact information
-* Device identifiers
-* IP address
-* Location information
-* Usage or analytics data
-* Crash reports
-* Advertising identifiers
-* Information about the games you play
+  .not-collect-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--crimson);
+    background: rgba(224, 46, 107, 0.12);
+    border: 1px solid rgba(224, 46, 107, 0.35);
+    border-radius: 6px;
+    padding: 2px 8px;
+    margin-bottom: 10px;
+  }
 
-The App does not contain third-party advertising or analytics services.
+  .summary-banner {
+    text-align: center;
+    background: linear-gradient(135deg, rgba(41, 199, 224, 0.12), rgba(224, 46, 107, 0.12));
+    border: 1px solid var(--panel-border);
+    border-radius: 14px;
+    padding: 20px 24px;
+    font-weight: 600;
+    font-size: 15px;
+    margin-top: 8px;
+  }
 
-## Game ROMs and Save Data
+  footer {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 13px;
+    padding-top: 24px;
+    border-top: 1px solid var(--panel-border);
+  }
+  footer p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
 
-Game ROMs, save data, screenshots, and other files used by EmuDes are processed and stored locally on your device.
+  <header class="hero">
+    <div class="logo-badge">ED</div>
+    <h1>Privacy Policy</h1>
+    <div class="updated">Last updated: August 24, 2026</div>
+    <p class="tagline">EmuDeS ("the App") is a Nintendo DS emulator for iPhone and iPad.</p>
+  </header>
 
-EmuDes does not upload or transmit these files to the developer or any third party.
+  <div class="card" style="margin-bottom:40px;">
+    <p style="margin:0;">We respect your privacy. EmuDeS does not collect, store, transmit, or share personal information or usage data.</p>
+  </div>
 
-You are responsible for ensuring that you have the legal right to use any game ROM or other content loaded into the App.
+  <section id="collect">
+    <h2>Information We Collect</h2>
+    <div class="card">
+      <span class="not-collect-badge">We do not collect</span>
+      <ul>
+        <li>Name, email address, or contact information</li>
+        <li>Device identifiers</li>
+        <li>IP address</li>
+        <li>Location information</li>
+        <li>Usage or analytics data</li>
+        <li>Crash reports</li>
+        <li>Advertising identifiers</li>
+        <li>Information about the games you play</li>
+      </ul>
+      <p style="margin-top:16px; color: var(--text-muted);">The App does not contain third-party advertising or analytics services.</p>
+    </div>
+  </section>
 
-## Network Access
+  <section id="roms">
+    <h2>Game ROMs and Save Data</h2>
+    <div class="card">
+      <p>Game ROMs, save data, screenshots, and other files used by EmuDeS are processed and stored locally on your device.</p>
+      <p>EmuDeS does not upload or transmit these files to the developer or any third party.</p>
+      <p>You are responsible for ensuring that you have the legal right to use any game ROM or other content loaded into the App.</p>
+    </div>
+  </section>
 
-EmuDes does not require an account or registration and does not use a developer-operated server to collect user information.
+  <section id="network">
+    <h2>Network Access</h2>
+    <div class="card">
+      <p>EmuDeS does not require an account or registration and does not use a developer-operated server to collect user information.</p>
+      <p>If a future version of the App introduces network-based features, this Privacy Policy will be updated accordingly before such features are introduced.</p>
+    </div>
+  </section>
 
-If a future version of the App introduces network-based features, this Privacy Policy will be updated accordingly before such features are introduced.
+  <section id="third-party">
+    <h2>Third-Party Services</h2>
+    <div class="card">
+      <p style="margin:0;">EmuDeS does not use third-party services that collect personal information or track users.</p>
+    </div>
+  </section>
 
-## Third-Party Services
+  <section id="children">
+    <h2>Children's Privacy</h2>
+    <div class="card">
+      <p style="margin:0;">Because EmuDeS does not collect personal information, the App does not knowingly collect personal information from children or adults.</p>
+    </div>
+  </section>
 
-EmuDes does not use third-party services that collect personal information or track users.
+  <section id="security">
+    <h2>Data Security</h2>
+    <div class="card">
+      <p style="margin:0;">Since EmuDeS does not collect or transmit personal information, there is no personal information stored on our servers.</p>
+    </div>
+  </section>
 
-## Children's Privacy
+  <section id="changes">
+    <h2>Changes to This Privacy Policy</h2>
+    <div class="card">
+      <p style="margin:0;">We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last updated" date.</p>
+    </div>
+  </section>
 
-Because EmuDes does not collect personal information, the App does not knowingly collect personal information from children or adults.
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p style="margin:0;">If you have questions about this Privacy Policy, please contact us through the support information provided on the App Store product page.</p>
+    </div>
+  </section>
 
-## Data Security
+  <div class="summary-banner">
+    EmuDeS does not collect, transmit, or share personal data.
+  </div>
 
-Since EmuDes does not collect or transmit personal information, there is no personal information stored on our servers.
+  <footer style="margin-top:40px;">
+    <p><a href="support.html">&larr; Back to Support</a></p>
+    <p>&copy; 2026 EmuDeS. All rights reserved.</p>
+  </footer>
 
-## Changes to This Privacy Policy
-
-We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last updated" date.
-
-## Contact
-
-If you have questions about this Privacy Policy, please contact us through the support information provided on the App Store product page.
-
----
-
-**EmuDes does not collect, transmit, or share personal data.**
+</div>
+</body>
+</html>
